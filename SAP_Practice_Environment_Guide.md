@@ -86,9 +86,9 @@
 
 ---
 
-### 3) SAP S/4HANA Fully-Activated Appliance + SAP Cloud Appliance Library ⭐
+### 3) SAP S/4HANA Fully-Activated Appliance + SAP Cloud Appliance Library (المسار المضمون لSPRO)
 
-ده **المسار الرئيسي**.
+ده **المسار الوحيد اللي بيضمن SPRO**، بس **مش مجاني 100%** — عشان كده ترتيبه رقم 4 في التوصية النهائية.
 
 **بيديك إيه بالظبط:**
 
